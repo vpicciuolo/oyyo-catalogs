@@ -29,6 +29,17 @@ Sync is manual. Existing app builds without catalog-sync support need a compatib
 
 SHA-256 verifies consistency with the manifest; it is not an independent digital signature or a benchmark score.
 
+## How the catalogs fit together
+
+| Catalog | Purpose |
+| --- | --- |
+| Roles | Identify the expertise a project needs. |
+| Teams | Bring complementary roles together around a goal. |
+| Tasks | Define the outcome and the work to review. |
+| Creative directions | Guide the style and presentation of the result. |
+
+A department can reuse a common approach across projects while retaining its own goals, resources and approval responsibilities.
+
 ## Explore the catalogs
 
 | Repository | Purpose |
